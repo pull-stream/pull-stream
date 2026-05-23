@@ -87,6 +87,6 @@ Therefore, as it is better to have one callback at the sink, wait until the sour
 has finished cleaning up before callingback to the pink with an error.)
 
 In some cases you may want the stream to continue, and the the through stream can just ignore
-an any lines that do not parse. An example where you definately
+an any lines that do not parse. An example where you definitely
 want a through stream to abort on invalid input would be an encrypted stream, which
 should be broken into chunks that are encrypted separately.
